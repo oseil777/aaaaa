@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Formulario de Alta</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f2f2f2;
+      display: flex;
+      justify-content: center;
+      padding: 40px 20px;
+    }
+
+    .formulario-container {
+      background-color: #ffffff;
+      padding: 40px;
+      border-radius: 8px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+      width: 100%;
+      max-width: 500px;
+    }
+
+    .logo {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    .logo img {
+      width: 150px;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 25px;
+      color: #333;
+    }
+
+    .campo {
+      margin-bottom: 18px;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 5px;
+      font-weight: bold;
+      color: #444;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    input[type="password"],
+    select {
+      width: 100%;
+      padding: 8px 10px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+      box-sizing: border-box;
+      font-size: 14px;
+    }
+
+    .telefono-grupo {
+      display: flex;
+      gap: 8px;
+    }
+
+    .telefono-grupo select {
+      width: 110px;
+      flex-shrink: 0;
+    }
+
+    .telefono-grupo input {
+      flex: 1;
+      padding: 8px 10px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+      font-size: 14px;
+    }
+
+    .fecha-grupo {
+      display: flex;
+      gap: 8px;
+    }
+
+    .fecha-grupo select {
+      flex: 1;
+    }
+
+    .checkbox-campo {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+
+    .checkbox-campo input {
+      margin-top: 3px;
+    }
+
+    .checkbox-campo span {
+      font-size: 13px;
+      color: #444;
+      line-height: 1.5;
+    }
+
+    .checkbox-campo a {
+      color: #0066cc;
+      text-decoration: underline;
+    }
+
+    .btn-enviar {
+      width: 100%;
+      padding: 12px;
+      background-color: #0066cc;
+      color: white;
+      border: none;
+      border-radius: 4px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    .btn-enviar:hover {
+      background-color: #0052a3;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="formulario-container">
+
+    <!-- Logo local -->
+    <div class="logo">
+      <img src="logo.png" alt="Logo del servicio">
+    </div>
+
+    <h2>Alta en el servicio</h2>
+
+    <form action="#" method="post">
+
+      <!-- Idioma -->
+      <div class="campo">
+        <label for="idioma">Idioma:</label>
+        <select id="idioma" name="idioma">
+          <option value="es">Español</option>
+          <option value="en">Inglés</option>
+        </select>
+      </div>
+
+      <!-- Nombre -->
+      <div class="campo">
+        <label for="nombre">Nombre:</label>
+        <input type="text" id="nombre" name="nombre" placeholder="Introduce tu nombre">
+      </div>
+
+      <!-- Apellidos -->
+      <div class="campo">
+        <label for="apellidos">Apellidos:</label>
+        <input type="text" id="apellidos" name="apellidos" placeholder="Introduce tus apellidos">
+      </div>
+
+      <!-- Correo electrónico -->
+      <div class="campo">
+        <label for="email">Correo electrónico:</label>
+        <input type="email" id="email" name="email" placeholder="correo@ejemplo.com">
+      </div>
+
+      <!-- Contraseña -->
+      <div class="campo">
+        <label for="password">Contraseña:</label>
+        <input type="password" id="password" name="password" placeholder="Introduce una contraseña">
+      </div>
+
+      <!-- Fecha de nacimiento -->
+      <div class="campo">
+        <label>Fecha de nacimiento:</label>
+        <div class="fecha-grupo">
+
+          <!-- Día -->
+          <select name="dia" id="dia">
+            <option value="">Día</option>
+            <option value="1">1</option>
+            <option value="2">2</option>
+            <option value="3">3</option>
+            <option value="4">4</option>
+            <option value="5">5</option>
+            <option value="6">6</option>
+            <option value="7">7</option>
+            <option value="8">8</option>
+            <option value="9">9</option>
+            <option value="10">10</option>
+            <option value="11">11</option>
+            <option value="12">12</option>
+            <option value="13">13</option>
+            <option value="14">14</option>
+            <option value="15">15</option>
+            <option value="16">16</option>
+            <option value="17">17</option>
+            <option value="18">18</option>
+            <option value="19">19</option>
+            <option value="20">20</option>
+            <option value="21">21</option>
+            <option value="22">22</option>
+            <option value="23">23</option>
+            <option value="24">24</option>
+            <option value="25">25</option>
+            <option value="26">26</option>
+            <option value="27">27</option>
+            <option value="28">28</option>
+            <option value="29">29</option>
+            <option value="30">30</option>
+            <option value="31">31</option>
+          </select>
+
+          <!-- Mes -->
+          <select name="mes" id="mes">
+            <option value="">Mes</option>
+            <option value="1">Enero</option>
+            <option value="2">Febrero</option>
+            <option value="3">Marzo</option>
+            <option value="4">Abril</option>
+            <option value="5">Mayo</option>
+            <option value="6">Junio</option>
+            <option value="7">Julio</option>
+            <option value="8">Agosto</option>
+            <option value="9">Septiembre</option>
+            <option value="10">Octubre</option>
+            <option value="11">Noviembre</option>
+            <option value="12">Diciembre</option>
+          </select>
+
+          <!-- Año: este año y los tres anteriores -->
+          <select name="anio" id="anio">
+            <option value="">Año</option>
+            <option value="2026">2026</option>
+            <option value="2025">2025</option>
+            <option value="2024">2024</option>
+            <option value="2023">2023</option>
+          </select>
+
+        </div>
+      </div>
+
+      <!-- Teléfono -->
+      <div class="campo">
+        <label for="telefono">Teléfono:</label>
+        <div class="telefono-grupo">
+          <select name="prefijo" id="prefijo">
+            <option value="+34">+34</option>
+          </select>
+          <input type="text" id="telefono" name="telefono" placeholder="Número de teléfono">
+        </div>
+      </div>
+
+      <!-- Checkbox con enlaces -->
+      <div class="checkbox-campo">
+        <input type="checkbox" id="terminos" name="terminos">
+        <span>
+          He leído y acepto los
+          <a href="http://www.ticarte.com" target="_blank">términos y condiciones</a>,
+          la <a href="http://www.ticarte.com" target="_blank">política de privacidad</a>
+          y la <a href="http://www.ticarte.com" target="_blank">política de cookies</a>
+          del servicio.
+        </span>
+      </div>
+
+      <!-- Botón de envío -->
+      <input type="submit" class="btn-enviar" value="Registrarse">
+
+    </form>
+
+  </div>
+
+</body>
+</html>
